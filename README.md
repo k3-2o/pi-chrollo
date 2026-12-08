@@ -1,5 +1,7 @@
 # Chrollo
 
+> **Archived:** Development moved to [`pi-chrollo`](https://github.com/k3-2o/agent.d/tree/main/packages/pi-chrollo).
+
 > A retrieval layer for Pi's native session history. Search past conversations, read matched windows. No storage, no capture, no injection.
 
 ## Why
